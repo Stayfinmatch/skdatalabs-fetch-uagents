@@ -1,0 +1,11 @@
+[project]
+name = "skverity-stablecoin-preflight-uagent"
+version = "1.0.0"
+description = "SKVerity 9-Chain Stablecoin Preflight uAgent for Fetch.ai Agentverse & ASI:One"
+requires-python = ">=3.10"
+dependencies = [
+    "uagents>=0.25.5",
+    "uagents-core>=0.4.9",
+    "requests>=2.31.0",
+    "openai>=1.40.0",
+]
