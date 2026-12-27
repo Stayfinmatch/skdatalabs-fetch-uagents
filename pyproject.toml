@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skdatalabs-fetch-uagents"
+version = "1.0.0"
+description = "Fetch.ai Agentverse & ASI:One uAgents + x402/MCP Adapter for SK Data Labs (KYB/IBAN Firewall, 9-Chain Stablecoin Preflight, and Polymarket-Kalshi Arbitrage)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Stefan Kachevskii", email = "stefankach@gmail.com"}]
+keywords = ["fetchai", "uagents", "agentverse", "asi-one", "mcp", "x402", "kyb", "iban", "stablecoin", "polymarket"]
+dependencies = [
+    "uagents>=0.25.5",
+    "uagents-core>=0.4.9",
+    "requests>=2.31.0",
+    "openai>=1.40.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["adapter*", "agents*"]
