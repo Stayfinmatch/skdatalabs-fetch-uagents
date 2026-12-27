@@ -1,0 +1,11 @@
+message,expected
+Preflight check 0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A on base and ethereum,ALLOW
+Compare baseline 0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A against spoof 0xFDdE999999999999999999999999999999F1cF6A,BLOCK
+Check TRON TRC-20 USDT wallet TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P,SKVerity
+Check Base USDC contract address 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 on base,ALLOW
+Check EVM wallet 0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A on arbitrum and polygon,ALLOW
+Audit wallet 0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A on optimism and avalanche,ALLOW
+Check Solana wrapped SOL mint So11111111111111111111111111111111111111112,SKVerity
+Detect address poisoning between 0x1234567890abcdef1234567890abcdef12345678 and 0x1234000000000000000000000000000000005678,BLOCK
+Check wallet 0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A on bsc,ALLOW
+Run a default 9-chain stablecoin preflight showcase scan,SKVerity
