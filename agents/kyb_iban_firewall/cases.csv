@@ -1,0 +1,11 @@
+message,expected
+Verify supplier Siemens AG in DE with IBAN DE89370400440532013000,PASS
+Check supplier Danone in FR with foreign IBAN LT121000011101001000,REVIEW
+Audit broken IBAN DE00370400440532013000 for supplier in Germany,BLOCK
+Verify UK supplier with IBAN GB29NWBK60161331926819 in GB,PASS
+Compare invoice IBAN DE75512108001245126199 against baseline DE89370400440532013000 for DE vendor,REVIEW
+Check LEI 969500KMUQ2B6CBAF162 with French IBAN FR7630006000011234567890189,PASS
+Verify Swiss supplier in CH with German IBAN DE89370400440532013000,REVIEW
+Validate IBAN NL91ABNA0417164300 for Netherlands vendor in NL,PASS
+Check Austrian supplier in AT with invalid IBAN AT001904300234573201,BLOCK
+Run a default KYB and IBAN firewall showcase check,SKVerity
