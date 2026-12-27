@@ -1,0 +1,11 @@
+[project]
+name = "skarbitra-polymarket-kalshi-uagent"
+version = "1.0.0"
+description = "SKArbitra Polymarket-Kalshi Arbitrage & L2 Quant uAgent for Fetch.ai Agentverse & ASI:One"
+requires-python = ">=3.10"
+dependencies = [
+    "uagents>=0.25.5",
+    "uagents-core>=0.4.9",
+    "requests>=2.31.0",
+    "openai>=1.40.0",
+]
